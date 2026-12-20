@@ -4,7 +4,7 @@ An iOS and iPadOS app with camera-based, full-body motion games, in the spirit o
 
 ## Status
 
-Early planning. No app code yet.
+Week 1 of the initial experiment: a body tracking test app, `MoveTracker.swiftpm`. See [docs/week1-tracking-check.md](docs/week1-tracking-check.md) for how to run it and what to test.
 
 ## Planned approach
 
@@ -15,4 +15,5 @@ Early planning. No app code yet.
 
 ## Getting started
 
-Requirements will be added once the Xcode project is created (expected: latest Xcode, a physical device with a front camera, since the simulator has no camera feed).
+- Xcode 16 or later on a Mac, and an iPad or iPhone on iOS 17 or later (the simulator has no camera feed).
+- Open `MoveTracker.swiftpm` in Xcode (or in Swift Playgrounds on an iPad), choose your signing team, and run on the device.
